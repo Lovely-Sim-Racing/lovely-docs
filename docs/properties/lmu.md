@@ -56,6 +56,10 @@ The full inventory of LeMans Ultimate related properties.
 | `VE.LastLapConsumption` | `double` | Virtual Energy % used on the last completed lap, `0` until a lap is completed | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `VE.EstimatedLaps` | `double` | Laps the Virtual Energy left lasts, at `VE.Average5` (`VE.LastLapConsumption` until 5 laps are completed), `0` when unknown | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `VE.Average5` | `double` | Average Virtual Energy % per lap over the last 5 clean laps (no pit lane, no refuel), `0` until 5 laps are completed | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `VE.Average` | `double` | Average Virtual Energy % per lap over every clean lap of the session (no pit lane, no refuel), `0` until a lap is completed | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `VE.CurrentLapConsumption` | `double` | Virtual Energy % used so far on the current lap, `0` on a lap joined part way or after a refill | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `VE.RemainingTime` | `TimeSpan` | Time the Virtual Energy left lasts: `VE.EstimatedLaps` at the 5 lap average lap time (the last lap until there are 5), `00:00:00` when unknown | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `VE.FuelRatio` | `double` | Fuel / VE ratio: litres of fuel used per 1% of Virtual Energy, over every clean lap of the session, `0` until a lap is completed | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 
 ## Tyres
 
