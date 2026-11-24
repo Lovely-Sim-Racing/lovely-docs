@@ -12,10 +12,7 @@ All notable TeamLINQ changes related to the available properties and features ar
 * Added `(Array) TeamLINQ.Opponents.LapTimeAverage5`: each car's lap time averaged over its last 5 clean laps **P**{: .label .label-pro .mx-0 }
 * Added `(double) TeamLINQ.VE.Average`: Virtual Energy % per lap over every clean lap of the session (LMU) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 * Added `(double) TeamLINQ.VE.CurrentLapConsumption`: Virtual Energy % used so far on the current lap (LMU) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
-* Added `(TimeSpan) TeamLINQ.VE.RemainingTime`: time the Virtual Energy left lasts (LMU) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
-* Added `(double) TeamLINQ.VE.FuelRatio`: litres of fuel used per 1% of Virtual Energy over the session's clean laps (LMU) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 * Added `(bool) TeamLINQ.Held.VEPerLap` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
-* Added `(bool) TeamLINQ.Held.VEFuelRatio` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 
 ## v4.2.0.0 (Nov 19, 2026)
 
