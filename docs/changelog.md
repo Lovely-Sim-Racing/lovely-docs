@@ -17,6 +17,15 @@ All notable TeamLINQ changes related to the available properties and features ar
 * New [iRacing Properties](/properties/iracing.html)
   * Added `(TimeSpan) TeamLINQ.LapTime.Estimate`: iRacing's estimated lap time for the player's car at this track **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
   * Changed `(double) TeamLINQ.Fuel.Max` is now the tank the session allows, with the race's fuel limit applied (it was the full tank) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+* New [RaceRoom Properties](/properties/rrre.html)
+  * Added `(int) TeamLINQ.Session.Penalty` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(int) TeamLINQ.Flag.Yellow1/2/3` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(string) TeamLINQ.Tyres.CompoundFL/FR/RL/RR` (one compound per axle) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Tyres.Grip01/02/03/04` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Vehicle.EngineBrake` and `(double) TeamLINQ.Vehicle.SoC` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Info.Torque` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added Virtual Energy, as LMU: `(double) TeamLINQ.VE.Current`, `VE.LastLapConsumption`, `VE.Average5`, `VE.PerLap`, `VE.CurrentLapConsumption`, `VE.EstimatedLaps` and `(TimeSpan) TeamLINQ.VE.RemainingTime` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Changed `(int) TeamLINQ.Session.TotalLaps` now has the race's laps (it was always empty in RaceRoom) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 
 ## v4.2.0.0 (Nov 19, 2026)
 

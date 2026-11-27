@@ -11,11 +11,48 @@ The full inventory of RaceRoom Racing Experience related properties.
 **P**{: .label .label-pro .mx-0 .mb-1 } Available in **Team Pro**{: .mr-6 }
 **S**{: .label .label-starter .mx-0 .mb-1 } Available in **Team Starter**
 
+## Session
+
+| Property Name | Type | Definition | Tier |
+| :--- | :--- | :--- | :--- |
+| `Session.TotalLaps` | `int` | The race's laps (`-1` outside a lap race) | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Session.Penalty` | `int` | Penalties the player still has to serve, any kind (`0` none) | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+
+## Flags
+
+| Property Name | Type | Definition | Tier |
+| :--- | :--- | :--- | :--- |
+| `Flag.Yellow1` | `int` | `1` while sector 1 is under yellow | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Flag.Yellow2` | `int` | `1` while sector 2 is under yellow | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Flag.Yellow3` | `int` | `1` while sector 3 is under yellow | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+
 ## Info
 
 | Property Name | Type | Definition | Tier |
 | :--- | :--- | :--- | :--- |
 | `Info.HeadLights` | `int` | `1` while the headlights are on | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Info.Torque` | `double` | Engine torque | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+
+## Vehicle
+
+| Property Name | Type | Definition | Tier |
+| :--- | :--- | :--- | :--- |
+| `Vehicle.EngineBrake` | `double` | Engine braking setting | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Vehicle.SoC` | `double` | Hybrid battery state of charge, percentage | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+
+## Virtual Energy
+
+Measured the same way as in LMU. `VE.Current` is `-1` for a car without Virtual Energy.
+
+| Property Name | Type | Definition | Tier |
+| :--- | :--- | :--- | :--- |
+| `VE.Current` | `double` | Virtual Energy left, 0-1 | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `VE.LastLapConsumption` | `double` | Virtual Energy % used on the last lap | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `VE.Average5` | `double` | Virtual Energy % per lap over the last 5 clean laps | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `VE.PerLap` | `double` | Virtual Energy % per lap over every clean lap of the session | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `VE.CurrentLapConsumption` | `double` | Virtual Energy % used so far on the current lap | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `VE.EstimatedLaps` | `double` | Laps the Virtual Energy left lasts | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `VE.RemainingTime` | `TimeSpan` | Time the Virtual Energy left lasts, at the 5 lap average lap time | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 
 ## Incidents
 
@@ -44,6 +81,19 @@ The full inventory of RaceRoom Racing Experience related properties.
 | `Damage.Engine` | `double` | Engine damage, 0-1 | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 
 ## Tyres 
+
+The compound fitted on each axle and each tyre's grip.
+
+| Property Name | Type | Definition | Tier |
+| :--- | :--- | :--- | :--- |
+| `Tyres.CompoundFL` | `string` | Front left tyre compound name (Primary, Alternate, Soft, Medium, Hard), same as front right | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Tyres.CompoundFR` | `string` | Front right tyre compound name | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Tyres.CompoundRL` | `string` | Rear left tyre compound name, same as rear right | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Tyres.CompoundRR` | `string` | Rear right tyre compound name | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Tyres.Grip01` | `double` | Front left tyre grip, 0-1 | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Tyres.Grip02` | `double` | Front right tyre grip, 0-1 | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Tyres.Grip03` | `double` | Rear left tyre grip, 0-1 | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Tyres.Grip04` | `double` | Rear right tyre grip, 0-1 | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 
 The temperature thresholds of the tyres fitted: below `ColdTemp` the tyre is cold, around `OptimalTemp` it's in its window, above `HotTemp` it's overheating.
 
