@@ -73,6 +73,13 @@ The full inventory of iRacing related properties.
 | Property Name | Type | Definition | Tier |
 | :--- | :--- | :--- | :--- |
 | `Fuel.Pressure` | `double` | Fuel pressure | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Fuel.Max` | `double` | The tank the session allows: the car's tank times the lower of the player's and their class's fuel limit (e.g. 50 L of a 100 L tank in a race limited to 50%). SimHub's full tank while the session data has no tank size | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+
+## Lap Time
+
+| Property Name | Type | Definition | Tier |
+| :--- | :--- | :--- | :--- |
+| `LapTime.Estimate` | `TimeSpan` | iRacing's estimated lap time for the player's car at this track (`DriverCarEstLapTime`), a theoretical fast lap. `00:00:00` when unknown | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 
 ## Tyres
 

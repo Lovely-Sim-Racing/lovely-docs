@@ -14,6 +14,9 @@ All notable TeamLINQ changes related to the available properties and features ar
 * Added `(double) TeamLINQ.VE.CurrentLapConsumption`: Virtual Energy % used so far on the current lap (LMU) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 * Added `(TimeSpan) TeamLINQ.VE.RemainingTime`: time the Virtual Energy left lasts, at the 5 lap average lap time (LMU) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 * Added `(bool) TeamLINQ.Held.VEPerLap` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+* New [iRacing Properties](/properties/iracing.html)
+  * Added `(TimeSpan) TeamLINQ.LapTime.Estimate`: iRacing's estimated lap time for the player's car at this track **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Changed `(double) TeamLINQ.Fuel.Max` is now the tank the session allows, with the race's fuel limit applied (it was the full tank) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 
 ## v4.2.0.0 (Nov 19, 2026)
 
