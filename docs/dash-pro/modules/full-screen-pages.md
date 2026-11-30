@@ -73,7 +73,7 @@ Your recent laps with their deltas, next to your estimated, last and best lap.
 </div>
 
 ## Race Flags
-The flag you're under, full screen.
+The flag you're under, full screen. A faster class closing in behind you shows its class, the gap and the distance.
 
 <div class="dp-grid">
   <figure><img src="{{ site.baseurl }}/images/dash-pro/modules/full-screen-pages/race-flags.png" alt="Race Flags" width="758" loading="lazy"><figcaption>Race Flags</figcaption></figure>

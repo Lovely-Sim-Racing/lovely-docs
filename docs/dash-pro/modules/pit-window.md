@@ -18,4 +18,4 @@ The laps your next pit stop can be made on, and still reach the finish.
 * **White** until it opens, **green** while it's open, **red** on its last lap.
 * **NONE** when no stop is needed.
 * In F1, the latest lap the game gives you for your stop.
-* In Le Mans Ultimate, a **VE** tag shows when Virtual Energy sets the window.
+* In Le Mans Ultimate and RaceRoom, a **VE** tag shows when Virtual Energy sets the window.

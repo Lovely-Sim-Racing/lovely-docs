@@ -65,7 +65,7 @@ Where you are, and who is around you.
 | Incidents | Main · Data |
 
 ## Fuel and Energy
-Fuel, Virtual Energy (Le Mans Ultimate) and hybrid battery, and the strategy around them.
+Fuel, Virtual Energy (Le Mans Ultimate, RaceRoom) and hybrid battery, and the strategy around them.
 
 | Module | Where |
 | :--- | :--- |

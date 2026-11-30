@@ -17,4 +17,4 @@ The fuel to add at your next stop to reach the finish, or the fuel you'll have l
 * **REFUEL** (yellow): while a stop is needed, the fuel to add to reach the finish, at most what fits in the tank.
 * **FINISH**: when you can make it without stopping, the fuel left when you cross the line.
 * When more than one stop is needed, it tells you how many.
-* In Le Mans Ultimate, it works with Virtual Energy when that runs out before the fuel.
+* In Le Mans Ultimate and RaceRoom, it works with Virtual Energy when that runs out before the fuel.

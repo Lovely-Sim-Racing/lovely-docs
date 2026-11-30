@@ -19,6 +19,7 @@ What you edit is what you see on the dash. Unticking a level only hides its Pres
 Open **Manage Devices & Controls** to add the SimHub devices you run Lovely Dash Pro on.
 
 * **Add a device** from the list of your SimHub devices. Start it from a copy of **All Devices**, or from the pages Dash Pro comes with.
+* **Set its screen size**: **Standard** (854 x 480), **XL** (1280 x 480), **MXL** (1280 x 400) or **UXL** (1920 x 480). The layout editor then shows that size. See [Screen sizes](./layout.html#screen-sizes).
 * **Set its paging controls**: each device has its own **Next Page** and **Previous Page** buttons.
 * **Remove a device** to delete its Presets. This can't be undone.
 

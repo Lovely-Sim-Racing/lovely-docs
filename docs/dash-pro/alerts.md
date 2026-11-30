@@ -20,7 +20,7 @@ Some alerts have their own settings, such as fuel warning levels or launch RPM.
 ## Alerts
 
 * **Vehicle Settings**: when you change TC, ABS, brake bias, engine map and so on.
-* **Fuel**: low fuel warnings and **Pit Now**.
+* **Fuel**: low fuel and low Virtual Energy warnings, and **Pit Now**.
 * **Lap Review**: the [Lap Review](./lap-review.html) at the line.
 * **Pit Limiter**: speed and gear while the limiter is on.
 * **Engine & Ignition**: IGN OFF and ENG OFF.
@@ -28,7 +28,7 @@ Some alerts have their own settings, such as fuel warning levels or launch RPM.
 * **Lift & Coast**: LIFT NOW in Le Mans Ultimate.
 * **Engine Warnings**: when the engine runs too hot or loses pressure.
 * **Penalty**: until you serve your penalty.
-* **Flags**: when a flag is out.
+* **Flags**: when a flag is out, or a faster class closes in behind you (with its class, the gap and the distance).
 * **Damage**: when your damage gets worse.
 * **Rotary Dials**: when you turn a supported rotary dial.
 

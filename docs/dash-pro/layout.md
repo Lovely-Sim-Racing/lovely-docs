@@ -28,3 +28,13 @@ Design each page in the layout editor:
 * Turn on **Preview Layout** to see the page live on the device selected at the top.
 
 See [Modules](./modules.html) for everything you can place on a page.
+
+## Screen sizes
+Lovely Dash Pro is one dashboard in SimHub that fits four screen sizes, and SimHub shows the right one for each screen (SimHub 9.13.9 or later):
+
+* **Standard**: 854 x 480
+* **XL**: 1280 x 480
+* **MXL**: 1280 x 400
+* **UXL**: 1920 x 480
+
+The same Preset works on every size. The wider sizes add **Wings**, a column of Module Data rows on each side of the dash; the UXL also has an extra Module Pro column on each side. Set each device's size in [Manage Devices & Controls](./concept.html#managing-your-devices).

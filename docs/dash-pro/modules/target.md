@@ -18,4 +18,4 @@ How much fuel to use per lap to reach the finish, or to save a stop.
 * **Stops still to make**: what you'd need per lap to make one stop fewer. It stays grey while that's out of reach, and shows **-PIT** once it's within reach.
 * The badge compares your last lap with the target.
 * Its colour tells you whether the target is tight or comfortable.
-* In Le Mans Ultimate it uses Virtual Energy when that runs out first. In F1, with no refuelling, it's always to the finish.
+* In Le Mans Ultimate and RaceRoom it uses Virtual Energy when that runs out first. In F1, with no refuelling, it's always to the finish.

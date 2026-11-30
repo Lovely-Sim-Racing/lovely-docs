@@ -19,7 +19,7 @@ Your fuel, Virtual Energy and hybrid battery as bars along the Topbar or the Sid
 </div>
 
 * **Fuel**: how full the tank is. It changes colour as the level drops and blinks when you're nearly out.
-* **Virtual Energy** (Le Mans Ultimate): the Virtual Energy left.
+* **Virtual Energy** (Le Mans Ultimate, RaceRoom): the Virtual Energy left.
 * **Fuel / VE**: both bars together.
 * **SoC**: the hybrid battery's charge. It turns red when nearly empty and green when nearly full.
 
