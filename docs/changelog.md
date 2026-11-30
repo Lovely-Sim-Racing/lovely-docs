@@ -7,7 +7,27 @@ nav_order: 50
 # Changelog
 All notable TeamLINQ changes related to the available properties and features are documented in this file. 
 
-## v4.2.0.0 (Nov 19, 2026) **Latest**{: .label .label-green .mx-0 }
+## v4.3.0.0 **Latest**{: .label .label-green .mx-0 }
+
+* Added `(Array) TeamLINQ.Opponents.LapTimeAverage5`: each car's lap time averaged over its last 5 clean laps **P**{: .label .label-pro .mx-0 }
+* Added `(double) TeamLINQ.VE.PerLap`: Virtual Energy % per lap over every clean lap of the session (LMU) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+* Added `(double) TeamLINQ.VE.CurrentLapConsumption`: Virtual Energy % used so far on the current lap (LMU) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+* Added `(TimeSpan) TeamLINQ.VE.RemainingTime`: time the Virtual Energy left lasts, at the 5 lap average lap time (LMU) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+* Added `(bool) TeamLINQ.Held.VEPerLap` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+* New [iRacing Properties](/properties/iracing.html)
+  * Added `(TimeSpan) TeamLINQ.LapTime.Estimate`: iRacing's estimated lap time for the player's car at this track **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Changed `(double) TeamLINQ.Fuel.Max` is now the tank the session allows, with the race's fuel limit applied (it was the full tank) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+* New [RaceRoom Properties](/properties/rrre.html)
+  * Added `(int) TeamLINQ.Session.Penalty` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(int) TeamLINQ.Flag.Yellow1/2/3` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(string) TeamLINQ.Tyres.CompoundFL/FR/RL/RR` (one compound per axle) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Tyres.Grip01/02/03/04` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Vehicle.EngineBrake` and `(double) TeamLINQ.Vehicle.SoC` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Info.Torque` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added Virtual Energy, as LMU: `(double) TeamLINQ.VE.Current`, `VE.LastLapConsumption`, `VE.Average5`, `VE.PerLap`, `VE.CurrentLapConsumption`, `VE.EstimatedLaps` and `(TimeSpan) TeamLINQ.VE.RemainingTime` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Changed `(int) TeamLINQ.Session.TotalLaps` now has the race's laps (it was always empty in RaceRoom) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+
+## v4.2.0.0 (Nov 19, 2026)
 
 * Added `(int) TeamLINQ.Session.WetnessTrend`: the track getting wetter or drying (iRacing, LMU, rFactor 2, ACC) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 * Changed `(double) TeamLINQ.Session.AirTemp` and `TeamLINQ.Session.TrackTemp` now follow `Unit.Temp` in F1 and Automobilista 2 too (they were always °C there) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
