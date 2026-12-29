@@ -109,7 +109,7 @@ These are the in-car adjustments (`dc...` values) of cars that have them.
 | `Vehicle.EngineBrake` | `double` | Engine braking setting | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Vehicle.Boost` | `double` | Boost level setting | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Vehicle.BiasFine` | `double` | Brake bias fine adjustment | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
-| `Vehicle.BrakeMIG` | `double` | Brake bias migration, from the car setup | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Vehicle.BrakeMIG` | `double` | Brake bias migration: live when the car sends it, otherwise from the car setup | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Vehicle.BrakePeak` | `double` | Peak brake bias setting, on cars with an in-car adjustment | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Vehicle.BrakeMAG` | `double` | Brake misc (MAG) setting | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Vehicle.Diff` | `double` | Differential preload setting | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
