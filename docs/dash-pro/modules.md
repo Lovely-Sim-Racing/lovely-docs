@@ -125,6 +125,7 @@ The car's adjustable settings: each shows its current value and pops up when you
 | Front Roll Bar | Main |
 | Rear Roll Bar | Main |
 | Roll Bars | Main |
+| Rear Wing | Main |
 | Weight Jacker | Main |
 
 ## Car Status
