@@ -30,7 +30,7 @@ Design each page in the layout editor:
 See [Modules](./modules.html) for everything you can place on a page.
 
 ## Screen sizes
-Lovely Dash Pro is one dashboard in SimHub that fits five screen sizes, and SimHub shows the right one for each screen (SimHub 9.13.15 or later):
+Lovely Dash Pro is one dashboard in SimHub that fits five screen sizes, and SimHub shows the right one for each screen (SimHub 9.13.15 and Lovely Plugin 4.4.0.0 or later):
 
 * **Standard**: 854 x 480
 * **XL**: 1280 x 480

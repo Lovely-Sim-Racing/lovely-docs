@@ -35,6 +35,7 @@ Lap times, sector times and the clock.
 | Current Lap | Main · Data |
 | Estimated Lap | Main · Data |
 | Delta ([bar](./modules/delta.html)) | Main · Data · Topbar · Sidebar |
+| [Delta to Leader](./modules/delta.html) | Main · Data · Topbar · Sidebar |
 | Session Best | Main · Data |
 | Overall Session Best | Main · Data |
 | Class Session Best | Main · Data |
@@ -58,6 +59,7 @@ Where you are, and who is around you.
 | [Class Ahead](./modules/gaps.html) | Main · Data |
 | [Class Behind](./modules/gaps.html) | Main · Data |
 | [Class Gaps](./modules/gaps.html) | Main · Topbar |
+| [Gap to Leader](./modules/gaps.html) | Main · Data |
 | [Linear Map](./modules/linear-map.html) | Topbar · Sidebar |
 | [Spotter](./modules/spotter.html) | Topbar · Sidebar |
 | [Pit Loss](./modules/pit-loss.html) | Main · Data |
