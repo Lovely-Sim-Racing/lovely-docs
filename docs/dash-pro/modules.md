@@ -92,32 +92,32 @@ Fuel, Virtual Energy (Le Mans Ultimate, RaceRoom) and hybrid battery, and the st
 | VE This Lap | Main · Data |
 | VE Ratio | Main · Data |
 | [Fuel / VE](./modules/fuel-and-energy-bars.html) | Topbar · Sidebar |
-| SoC ([bar](./modules/fuel-and-energy-bars.html)) | Main · Topbar · Sidebar |
+| SoC ([bar](./modules/fuel-and-energy-bars.html)) | Main · Data · Topbar · Sidebar |
 
 ## Car Settings
 The car's adjustable settings: each shows its current value and pops up when you change it.
 
 | Module | Where |
 | :--- | :--- |
-| TC | Main |
-| TC 2 | Main |
-| TC Slip | Main |
-| ABS | Main |
-| Brake Bias | Main |
-| Brake Migration | Main |
-| Engine Map | Main |
-| Fuel Mix | Main |
-| Engine Power | Main |
-| Engine Brake | Main |
-| Turbo | Main |
-| Boost | Main |
-| ERS | Main |
-| MGU | Main |
-| MGU-K | Main |
-| Regen | Main |
+| TC | Main · Data |
+| TC 2 | Main · Data |
+| TC Slip | Main · Data |
+| ABS | Main · Data |
+| Brake Bias | Main · Data |
+| Brake Migration | Main · Data |
+| Engine Map | Main · Data |
+| Fuel Mix | Main · Data |
+| Engine Power | Main · Data |
+| Engine Brake | Main · Data |
+| Turbo | Main · Data |
+| Boost | Main · Data |
+| ERS | Main · Data |
+| MGU | Main · Data |
+| MGU-K | Main · Data |
+| Regen | Main · Data |
 | ERS Mode | Main · Data |
 | P2P | Main · Data |
-| Throttle Shape | Main |
+| Throttle Shape | Main · Data |
 | Differential | Main |
 | Diff Entry | Main |
 | Diff Mid | Main |
