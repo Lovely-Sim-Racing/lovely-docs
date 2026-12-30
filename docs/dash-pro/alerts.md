@@ -28,7 +28,7 @@ Some alerts have their own settings, such as fuel warning levels or launch RPM.
 * **Lift & Coast**: LIFT NOW in Le Mans Ultimate.
 * **Engine Warnings**: when the engine runs too hot or loses pressure.
 * **Penalty**: until you serve your penalty.
-* **Flags**: when a flag is out, or a faster class closes in behind you (with its class, the gap and the distance).
+* **Flags**: when a flag is out, or a faster class closes in behind you (with its class, the gap and the distance). Open **Choose Flags** to pick which flags pop up, for every session or separately for practice, qualifying and race.
 * **Damage**: when your damage gets worse.
 * **Rotary Dials**: when you turn a supported rotary dial.
 
