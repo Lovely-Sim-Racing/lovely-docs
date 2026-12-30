@@ -62,6 +62,7 @@ The Opponent Leaderboard properties return an array, representing each driver on
 
 | `Opponents.BestLapTime` | `Array` of `string ` | Best lap time this session | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Opponents.LastLapTime` | `Array` of `string ` | Last lap time | **P**{: .label .label-pro .mx-0 } |
+| `Opponents.LapTimeAverage5` | `Array` of `string ` | Lap time averaged over the last 5 clean laps this session (laps in the pit lane and the first lap seen don't count); `00:00:00` until 5 laps | **P**{: .label .label-pro .mx-0 } |
 
 | `Opponents.CurrentLap` | `Array` of `string ` | The lap the driver is on | **P**{: .label .label-pro .mx-0 } |
 | `Opponents.CurrentLapPrecise` | `Array` of `string ` | The lap the driver is on, plus how far around it they are (`12.45`) | **P**{: .label .label-pro .mx-0 } |

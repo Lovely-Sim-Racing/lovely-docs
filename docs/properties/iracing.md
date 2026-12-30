@@ -24,6 +24,7 @@ The full inventory of iRacing related properties.
 | `Session.WindSpeed` | `double` | Wind speed, in m/s | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Session.WindDirection` | `double` | Wind direction, in radians | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Session.TrackStatus` | `double` | Track wetness, from iRacing's `TrackWetness` (`1` dry, higher is wetter) | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Weather.Raining` | `double` | How hard it's raining now, from iRacing's `Precipitation`: 0 (none) ... 1 (heaviest) | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 
 
 ## DRS
@@ -72,6 +73,13 @@ The full inventory of iRacing related properties.
 | Property Name | Type | Definition | Tier |
 | :--- | :--- | :--- | :--- |
 | `Fuel.Pressure` | `double` | Fuel pressure | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Fuel.Max` | `double` | The tank the session allows: the car's tank times the lower of the player's and their class's fuel limit (e.g. 50 L of a 100 L tank in a race limited to 50%). SimHub's full tank while the session data has no tank size | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+
+## Lap Time
+
+| Property Name | Type | Definition | Tier |
+| :--- | :--- | :--- | :--- |
+| `LapTime.Estimate` | `TimeSpan` | iRacing's estimated lap time for the player's car at this track (`DriverCarEstLapTime`), a theoretical fast lap. `00:00:00` when unknown | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 
 ## Tyres
 
