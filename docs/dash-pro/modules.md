@@ -142,6 +142,8 @@ How the car is doing.
 | Oil Level | Main · Data |
 | Fuel Pressure | Main · Data |
 | Torque | Main · Data |
+| Clutch Temp (Automobilista 2) | Main · Data |
+| Clutch Wear (Automobilista 2) | Main · Data |
 | [Tire Front Left / Front Right / Rear Left / Rear Right, and their AVG](./modules/tires.html) | Main |
 | [Functions](./modules/functions.html) | Data |
 

@@ -46,6 +46,9 @@ All notable TeamLINQ changes related to the available properties and features ar
   * Added `(int) TeamLINQ.Session.Penalty` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 * New [Automobilista 2 Properties](/properties/automobilista.html)
   * Added `(double) TeamLINQ.Vehicle.Heading`: the direction the car points, in radians from north **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Info.ClutchTemp`: the clutch temperature, in SimHub's temperature unit **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Info.ClutchWear`: the clutch wear, from 0 (new) to 1 **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(bool) TeamLINQ.Info.ClutchOverheated` and `(bool) TeamLINQ.Info.ClutchSlipping`: the game's own clutch warnings **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 * New [Lap Review Properties](/properties/player.html#lap-review): the last completed lap, measured by the plugin
   * Added `(string) TeamLINQ.LapReview.Lap` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
   * Added `(string) TeamLINQ.LapReview.LapTime` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }

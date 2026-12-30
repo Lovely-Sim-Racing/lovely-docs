@@ -32,6 +32,10 @@ The full inventory of Automobilista 2 related properties.
 | Property Name | Type | Definition | Tier |
 | :--- | :--- | :--- | :--- |
 | `Info.Torque` | `double` | Engine torque | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Info.ClutchTemp` | `double` | Clutch temperature, in SimHub's temperature unit | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Info.ClutchWear` | `double` | Clutch wear, from 0 (new) to 1 | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Info.ClutchOverheated` | `bool` | `true` while the game says the clutch is overheated | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Info.ClutchSlipping` | `bool` | `true` while the game says the clutch is slipping | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 
 ## Vehicle
 
