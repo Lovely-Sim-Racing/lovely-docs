@@ -168,6 +168,7 @@ Conditions and flags.
 | Module | Where |
 | :--- | :--- |
 | [Weather](./modules/weather.html) | Data |
+| Wind (iRacing) | Main · Data |
 | [Flag](./modules/flag.html) | Topbar · Sidebar |
 
 ## Combined

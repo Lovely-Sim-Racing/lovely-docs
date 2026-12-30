@@ -34,6 +34,7 @@ All notable TeamLINQ changes related to the available properties and features ar
   * Added `(double) TeamLINQ.Player.iRatingChange` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
   * Added `(double) TeamLINQ.Player.ClassSoF` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
   * Added `(string) TeamLINQ.Info.EngineWarnings` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Vehicle.Heading`: the direction the car points, in radians from north **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 * New [EA Sports WRC Properties](/properties/eawrc.html)
   * Added `(double) TeamLINQ.Session.TrackPositionDistance` (distance along the stage, as Assetto Corsa Rally) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 * New [rFactor 2 Properties](/properties/rf2.html)
@@ -43,6 +44,8 @@ All notable TeamLINQ changes related to the available properties and features ar
   * Added `(double) TeamLINQ.Weather.DarkCloud` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
   * Added `(int) TeamLINQ.Info.Overheating` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
   * Added `(int) TeamLINQ.Session.Penalty` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+* New [Automobilista 2 Properties](/properties/automobilista.html)
+  * Added `(double) TeamLINQ.Vehicle.Heading`: the direction the car points, in radians from north **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
 * New [Lap Review Properties](/properties/player.html#lap-review): the last completed lap, measured by the plugin
   * Added `(string) TeamLINQ.LapReview.Lap` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
   * Added `(string) TeamLINQ.LapReview.LapTime` **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }

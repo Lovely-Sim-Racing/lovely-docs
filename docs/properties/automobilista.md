@@ -37,6 +37,7 @@ The full inventory of Automobilista 2 related properties.
 
 | Property Name | Type | Definition | Tier |
 | :--- | :--- | :--- | :--- |
+| `Vehicle.Heading` | `double` | Direction the car points, in radians from north | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Vehicle.BoostActive` | `bool` | `true` while push-to-pass boost is active | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Vehicle.Boost` | `int` | Push-to-pass boost left | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Vehicle.ERSDeployMode` | `double` | ERS deployment mode | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
