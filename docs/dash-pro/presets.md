@@ -6,7 +6,7 @@ nav_order: 50
 ---
 
 # Import, Export & Browse Presets
-A Preset holds a level's pages, layouts, Lap Review and alert settings, and can be saved as a `.dashpro` file. The three buttons work on the level selected at the top of Dash Pro.
+A Preset holds a level's pages, layouts, Lap Review and alert settings, and can be saved as a `.dashpro` file. **Browse Presets**, **Import** and **Export** are in the **Presets** menu at the top right, and work on the level selected at the top of Dash Pro. The Device Idle Screen isn't part of a Preset.
 
 ## Import
 **Import** replaces the selected level's setup with a `.dashpro` file.

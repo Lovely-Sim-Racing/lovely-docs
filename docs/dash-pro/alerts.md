@@ -32,5 +32,8 @@ Some alerts have their own settings, such as fuel warning levels or launch RPM.
 * **Damage**: when your damage gets worse.
 * **Rotary Dials**: when you turn a supported rotary dial.
 
+## Pit Lane Alert
+The lines of the dash turn the pit limiter color while you're in the pit lane. Turn **Pit Lane Alert** on or off in the plugin's **Settings** tab.
+
 ## Clear Alerts
 Set a **Clear Alerts** button to hide the alerts on screen until they come back.

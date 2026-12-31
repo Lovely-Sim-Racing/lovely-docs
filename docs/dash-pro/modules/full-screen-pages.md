@@ -92,3 +92,13 @@ The damage to your car, by area, with the suspension at each corner.
 <div class="dp-grid">
   <figure><img src="{{ site.baseurl }}/images/dash-pro/modules/full-screen-pages/damage.png" alt="Damage" width="758" loading="lazy"><figcaption>Damage</figcaption></figure>
 </div>
+
+## Screen Capture
+A part of your own desktop, for example another app's window. To choose which part:
+
+1. In SimHub, open **Dash Studio > Settings > Screen capture**.
+2. Click **Edit area on screen**.
+3. Move and size the area, then click **Save**.
+
+{: .highlight }
+> SimHub has one capture area. Every dash and page using Screen Capture shows the same one.

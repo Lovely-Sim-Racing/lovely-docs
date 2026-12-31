@@ -25,6 +25,15 @@ Open **Manage Devices & Controls** to add the SimHub devices you run Lovely Dash
 
 With **Device** unticked, every device shows the same **All Devices** Preset.
 
+## Device Idle Screen
+The **Device Idle Screen** tab sets what a device shows while you're not driving.
+
+* **Default Settings**: the Idle Screen from the plugin's **Settings** tab.
+* **Personalized**: the device's own number, name, logo and background.
+* **Screen Capture**: the part of your desktop hidden behind your dash, as if you could see through it. See [Screen Capture](./modules/full-screen-pages.html#screen-capture) to set it up.
+
+It belongs to the device and is never part of a Preset.
+
 ## Selecting and targeting your sim, class and vehicle
 Tick **Sim**, **Class** or **Vehicle** to target a setup more precisely, then pick the one to edit from its dropdown.
 

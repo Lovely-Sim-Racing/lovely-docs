@@ -20,6 +20,7 @@ With Dash Pro you can:
 
 * Build as many pages as you like, each from modules or as one full screen page.
 * Give each device, sim, car class or car its own setup.
+* Give each device its own idle screen.
 * Pick the sessions (Practice, Qualifying, Race) each page shows in.
 * Set up the Lap Review that pops up when you cross the line.
 * Choose which alerts and notifications show, and how they look.
