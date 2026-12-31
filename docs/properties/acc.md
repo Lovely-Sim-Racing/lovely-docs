@@ -22,8 +22,8 @@ The full inventory of Assetto Corsa Competizione related properties.
 | Property Name | Type | Definition | Tier |
 | :--- | :--- | :--- | :--- |
 | `Session.Time` | `double` | In-game time of day, in seconds since midnight | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
-| `Session.WindSpeed` | `double` | Wind speed, in m/s | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
-| `Session.WindDirection` | `double` | Wind direction, in radians | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Session.WindSpeed` | `double` | Wind speed (ACC leaves it at 0) | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
+| `Session.WindDirection` | `double` | Wind direction (ACC leaves it at 0) | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Session.TrackStatus` | `string` | Track condition as ACC names it (`GREEN`, `FAST`, `OPTIMUM`, `GREASY`, `DAMP`, `WET`, `FLOODED`) | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 | `Session.RT.BestLapOpponentPosition` | `int` | Car index of the session's best lap, from ACC's broadcasting data | **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 } |
 

@@ -7,7 +7,34 @@ nav_order: 50
 # Changelog
 All notable TeamLINQ changes related to the available properties and features are documented in this file. 
 
-## v4.3.0.0 **Latest**{: .label .label-green .mx-0 }
+## v4.4.0.0 (Dec 31, 2026) **Latest**{: .label .label-green .mx-0 }
+
+* New Fuel Plan Properties: the rest of the race worked out by the plugin (the fuel margin setting kept as the reserve). Text values are empty while unknown
+  * Added `(string) TeamLINQ.Fuel.LapsToGo`: laps left to the finish (a timed race to the lap the player will finish on) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(string) TeamLINQ.Session.FinishLap`: timed sessions, the lap the player will finish on **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Fuel.ToRefuel`: fuel to add to finish, at most what fits in the tank **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Fuel.ToFinish`: fuel left at the finish **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(int) TeamLINQ.Fuel.Stops`: stops to finish, this one included **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(string) TeamLINQ.VE.ToRefuel`, `TeamLINQ.VE.ToFinish` and `TeamLINQ.VE.Stops`: the same in Virtual Energy, % (LMU, RaceRoom) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(bool) TeamLINQ.VE.Limiting`: Virtual Energy runs out before the fuel **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+* New Pit Window and Target Properties (Pro members and above; empty for everyone else)
+  * Added `(string) TeamLINQ.PitWindow.Open` and `TeamLINQ.PitWindow.Close`: the first and last lap to make the next stop on (F1: the game's last lap, no first lap) **P**{: .label .label-pro .mx-0 }
+  * Added `(string) TeamLINQ.PitWindow.Stops`: stops to finish, 0 when none is needed **P**{: .label .label-pro .mx-0 }
+  * Added `(bool) TeamLINQ.PitWindow.VE`: the window comes from Virtual Energy **P**{: .label .label-pro .mx-0 }
+  * Added `(string) TeamLINQ.Target.Value`: fuel (or Virtual Energy) to use per lap to reach the finish, or with stops still to make, to save one **P**{: .label .label-pro .mx-0 }
+  * Added `(bool) TeamLINQ.Target.VE`: the target is in Virtual Energy **P**{: .label .label-pro .mx-0 }
+  * Added `(string) TeamLINQ.Target.State`: `ok`, `tight` (the average within 5% of the target), `stop` (a stop can't be saved yet) or `pit` (a stop can be saved) **P**{: .label .label-pro .mx-0 }
+  * Added `(string) TeamLINQ.Target.Delta`: last lap's use minus the target **P**{: .label .label-pro .mx-0 }
+* New [iRacing Properties](/properties/iracing.html)
+  * Added `(double) TeamLINQ.Vehicle.Heading`: the direction the car points, in radians from north **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Changed `(double) TeamLINQ.Vehicle.BrakeMIG` is now live when the car sends it (it was always the car setup's value) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+* New [Automobilista 2 Properties](/properties/automobilista.html)
+  * Added `(double) TeamLINQ.Vehicle.Heading`: the direction the car points, in radians from north **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Info.ClutchTemp`: the clutch temperature, in SimHub's temperature unit **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(double) TeamLINQ.Info.ClutchWear`: the clutch wear, from 0 (new) to 1 **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+  * Added `(bool) TeamLINQ.Info.ClutchOverheated` and `(bool) TeamLINQ.Info.ClutchSlipping`: the game's own clutch warnings **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
+
+## v4.3.0.0 (Nov 30, 2026)
 
 * Added `(Array) TeamLINQ.Opponents.LapTimeAverage5`: each car's lap time averaged over its last 5 clean laps **P**{: .label .label-pro .mx-0 }
 * Added `(double) TeamLINQ.VE.PerLap`: Virtual Energy % per lap over every clean lap of the session (LMU) **P**{: .label .label-pro .mx-0 } **S**{: .label .label-starter .mx-0 }
